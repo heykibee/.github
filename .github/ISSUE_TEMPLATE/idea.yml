@@ -1,0 +1,11 @@
+name: An idea
+description: Something KiBEE should be able to do
+labels: [enhancement]
+body:
+  - type: textarea
+    id: want
+    attributes: { label: What would you like to say to KiBEE?, placeholder: "When my download finishes, tell me" }
+    validations: { required: true }
+  - type: textarea
+    id: why
+    attributes: { label: When would you use it? }

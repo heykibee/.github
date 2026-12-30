@@ -1,0 +1,21 @@
+name: Something went wrong
+description: KiBEE did the wrong thing, or nothing at all
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Everyone can read this. Leave out AI keys, passwords and anything private, also in screenshots.
+  - type: textarea
+    id: said
+    attributes: { label: What did you say or press?, placeholder: "Turn on captions" }
+    validations: { required: true }
+  - type: textarea
+    id: happened
+    attributes: { label: What happened, and what did you expect? }
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes: { label: KiBEE version, placeholder: "1.1.0" }
+  - type: dropdown
+    id: ai
+    attributes: { label: Which AI do you use with it?, options: [Gemini, ChatGPT, Grok, NVIDIA, Groq, DeepSeek, Mistral, OpenRouter, Another one, This PC only] }
