@@ -1,5 +1,7 @@
 <img src="https://raw.githubusercontent.com/heykibee/.github/main/profile/img/banner.webp" width="100%" alt="KiBEE, a fluffy panda in a blue hoodie, waving. Say it. KiBEE does it on your PC.">
 
+**K**eeps **I**deas and **B**uilds **E**ffortlessly **E**volving
+
 KiBEE is a panda that lives on your Windows desktop, listens for its name and gets things done.
 
 ### Install it
