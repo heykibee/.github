@@ -4,8 +4,8 @@ labels: [enhancement]
 body:
   - type: textarea
     id: want
-    attributes: { label: What would you like to say to KiBEE?, placeholder: "When my download finishes, tell me" }
+    attributes: { label: "What would you like to say to KiBEE?", placeholder: "When my download finishes, tell me" }
     validations: { required: true }
   - type: textarea
     id: why
-    attributes: { label: When would you use it? }
+    attributes: { label: "When would you use it?" }
