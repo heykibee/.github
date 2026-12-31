@@ -12,7 +12,7 @@ Paste this into PowerShell:
 irm https://raw.githubusercontent.com/heykibee/heykibee.github.io/main/install | iex
 ```
 
-Or [download the setup file](https://github.com/heykibee/heykibee.github.io/releases/download/v1.1.1/KiBEE-Setup-1.1.1.exe) (189 MB). You can [read the script](https://github.com/heykibee/heykibee.github.io/blob/main/install) first.
+Or [download the setup file](https://github.com/heykibee/heykibee.github.io/releases/download/v1.1.2/KiBEE-Setup-1.1.2.exe) (189 MB). You can [read the script](https://github.com/heykibee/heykibee.github.io/blob/main/install) first.
 
 ### Try saying
 
